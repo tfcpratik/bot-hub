@@ -10,10 +10,10 @@
 # You must not leave them as blank!
 # ===========================================================================
 Version: "1.4.0" # Don't change this!
-BotToken: "BOT_TOKEN" # If you don't know how to get it, Look at our docs: https://docs.plexdevelopment.net
+BotToken: "MTQyMTM0MDc0NjI1ODE4NjM5Mg.GtaO50.09OLjYiwZXtpSr9wwh0NKhYDtPgif9-qa8_z88" # If you don't know how to get it, Look at our docs: https://docs.plexdevelopment.net
 LicenseKey: "" # Join our discord server and create a ticket to get a license key! https://discord.gg/eRaeJdTsPY
-GuildID: "GUILD_ID" # This is your server's ID, Right click on your server icon and copy ID
-OwnerID: "OWNER_ID" # Your discord user ID, Right click on your username and copy ID
+GuildID: "1378573977894785035" # This is your server's ID, Right click on your server icon and copy ID
+OwnerID: "1361564663686369420" # Your discord user ID, Right click on your username and copy ID
 BotName: "Plex Bot"
 EmbedColors: "#3489a8" # Hex color
 LogCommands: false # If this is enabled it will log all the commands executed to the terminal
@@ -438,4 +438,5 @@ Emojis:
 # ===========================================================================
 # OTHER
 # ===========================================================================
+
 EnableBackups: true
